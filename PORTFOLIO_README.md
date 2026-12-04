@@ -44,7 +44,6 @@ Modern, responsive engineering portfolio showcasing advanced research in mechani
    - Hover effects and smooth transitions
 
 3. **Contact Section** (`#contact`)
-   - Email: dimaria.roberto@studium.unict.it
    - LinkedIn: https://www.linkedin.com/in/roberto-di-maria
    - GitHub: https://github.com/robertodimaria
 
