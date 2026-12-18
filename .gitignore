@@ -47,3 +47,6 @@ skills-lock.json
 .env
 .env.*
 *.log
+
+# Local personal documents
+documenti/
